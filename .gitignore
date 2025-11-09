@@ -1,0 +1,12 @@
+.DS_Store
+Thumbs.db
+*.pyc
+__pycache__/
+*.class
+*.o
+*.exe
+*.csv
+*.xlsx
+*.json
+*.env
+*.config
